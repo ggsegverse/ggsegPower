@@ -17,7 +17,7 @@
       </button>
       <span class="navbar-brand">
         <a class="navbar-link" href="../index.html">ggsegPower</a>
-        <span class="version label label-default" data-toggle="tooltip" data-placement="bottom" title="">2.0.2</span>
+        <span class="version label label-default" data-toggle="tooltip" data-placement="bottom" title="">3.0.0</span>
       </span>
     </div>
 
@@ -47,6 +47,11 @@
       <small>Source: <a href="https://github.com/ggsegverse/ggsegPower/blob/main/NEWS.md" class="external-link"><code>NEWS.md</code></a></small>
     </div>
 
+    <div class="section level2">
+<h2 class="page-header" data-toc-text="3.0.0" id="ggsegpower-300">ggsegPower 3.0.0<a class="anchor" aria-label="anchor" href="#ggsegpower-300"></a></h2>
+<ul><li>
+<code>power</code> is rebuilt with the current ggseg.extra pipeline as an S7 <code>ggseg_atlas</code>; <code>region</code> follows the label/region/display contract and <code>display</code> keeps the source spelling. The geometry is polished (simplified and smoothed), which makes the package markedly smaller. The fsaverage5 annotation files the build reads are restored to <code>data-raw/</code> so the atlas can be regenerated. Requires ggseg.formats &gt;= 0.0.4.9073.</li>
+</ul></div>
     <div class="section level2">
 <h2 class="page-header" data-toc-text="2.0.2" id="ggsegpower-202">ggsegPower 2.0.2<a class="anchor" aria-label="anchor" href="#ggsegpower-202"></a></h2>
 <ul><li>Atlas 2D geometry migrated to the sf-optional <code>brain_polygons</code> format (<code>ggseg.formats</code> 0.0.3). The atlases now render without <code>sf</code> and its GDAL/GEOS/PROJ system libraries, enabling wasm and air-gapped installs. Plots are unchanged.</li>
