@@ -27,7 +27,7 @@ power_3d <- make_aparc_2_3datlas(
   annot_dir = here::here("data-raw/fsaverage5/"),
   output_dir = here::here("data-raw/")
 )
-ggseg3d(atlas  = power_3d)
+ggseg3d(atlas = power_3d)
 
 ## fix atlas ----
 # you might need to do some alteration of the atlas data,
@@ -35,16 +35,18 @@ ggseg3d(atlas  = power_3d)
 # hemisphere information, and any unknown region should be NA
 power_n <- power_3d
 power_n <- unnest(power_n, ggseg_3d)
-power_n <- mutate(power_n,
+power_n <- mutate(
+  power_n,
   region = gsub("LH_|RH_|region_", "", region),
   region = ifelse(
     grepl("Unknown|\\?", region, ignore.case = TRUE),
-    NA, region
+    NA,
+    region
   ),
   atlas = "power_3d"
 )
 power_3d <- as_ggseg3d_atlas(power_n)
-ggseg3d(atlas  = power_3d)
+ggseg3d(atlas = power_3d)
 
 
 # Make palette ----
@@ -54,36 +56,46 @@ devtools::load_all(".")
 
 
 # Make 2d polygon ----
-power <- make_ggseg3d_2_ggseg(power_3d,
-                              steps = 6:7,
-                              tolerance = .5,
-                              output_dir = here::here("data-raw/"))
+power <- make_ggseg3d_2_ggseg(
+  power_3d,
+  steps = 6:7,
+  tolerance = 0.5,
+  output_dir = here::here("data-raw/")
+)
 
 plot(power)
 
 power |>
-  ggseg(atlas = ., show.legend = TRUE,
-        colour = "black",
-        mapping = aes(fill = region)) +
+  ggseg(
+    atlas = .,
+    show.legend = TRUE,
+    colour = "black",
+    mapping = aes(fill = region)
+  ) +
   scale_fill_brain("power", package = "ggsegPower", na.value = "black")
 
 
-usethis::use_data(power, power_3d,
-                  internal = FALSE,
-                  overwrite = TRUE,
-                  compress = "xz")
+usethis::use_data(
+  power,
+  power_3d,
+  internal = FALSE,
+  overwrite = TRUE,
+  compress = "xz"
+)
 
 
 # make hex ----
 atlas <- power
 
-p <- ggseg(atlas = atlas,
-           hemi = "left",
-           view = "lateral",
-           show.legend = FALSE,
-           colour = "grey30",
-           size = .2,
-           mapping = aes(fill = region)) +
+p <- ggseg(
+  atlas = atlas,
+  hemi = "left",
+  view = "lateral",
+  show.legend = FALSE,
+  colour = "grey30",
+  size = 0.2,
+  mapping = aes(fill = region)
+) +
   scale_fill_brain2(palette = atlas$palette) +
   theme_void() +
   hexSticker::theme_transparent()
@@ -100,7 +112,7 @@ lapply(c("png", "svg"), function(x) {
     p_family = "mono",
     p_size = 10,
     p_color = "grey30",
-    p_y = .6,
+    p_y = 0.6,
     h_fill = "white",
     h_color = "grey30"
   )
