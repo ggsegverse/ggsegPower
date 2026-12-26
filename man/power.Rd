@@ -12,7 +12,7 @@ A \link[ggseg.formats:ggseg_atlas]{ggseg.formats::ggseg_atlas} object (cortical)
 \description{
 Brain atlas for the Power cortical parcellation with 129 regions
 based on functional network organization of the human brain.
-Contains 2D polygon geometry for \code{\link[ggseg:ggbrain]{ggseg::geom_brain()}}.
+Contains 2D polygon geometry for \code{\link[ggseg:geom_brain]{ggseg::geom_brain()}}.
 }
 \examples{
 power()
