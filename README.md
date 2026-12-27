@@ -43,6 +43,7 @@ pak::pak("ggsegverse/ggsegPower")
 
 ``` r
 library(ggseg)
+library(ggseg.formats)
 library(ggsegPower)
 #> 
 #> Attaching package: 'ggsegPower'
