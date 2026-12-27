@@ -26,8 +26,9 @@ Remotes:
     ggsegverse/ggseg,
     ggsegverse/ggseg.formats,
     ggsegverse/ggseg3d
-URL: https://github.com/ggsegverse/ggsegPower
+URL: https://ggsegverse.github.io/ggsegPower/, https://github.com/ggsegverse/ggsegPower
 BugReports: https://github.com/ggsegverse/ggsegPower/issues
 Roxygen: list(markdown = TRUE)
 Config/testthat/edition: 3
 Config/roxygen2/version: 8.1.1
+Config/Needs/website: ggsegverse/ggseg.docs
