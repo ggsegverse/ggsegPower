@@ -7,7 +7,7 @@
 <!-- badges: start -->
 
 [![R-CMD-check](https://github.com/ggsegverse/ggsegPower/actions/workflows/R-CMD-check.yaml/badge.svg)](https://github.com/ggsegverse/ggsegPower/actions/workflows/R-CMD-check.yaml)
-[![r-universe](https://ggseg.r-universe.dev/badges/ggsegPower.png)](https://ggseg.r-universe.dev/ggsegPower)
+[![r-universe](https://ggsegverse.r-universe.dev/badges/ggsegPower.png)](https://ggsegverse.r-universe.dev/ggsegPower)
 <!-- badges: end -->
 
 This package contains dataset for plotting the Power atlas for
@@ -21,11 +21,11 @@ Petersen SE (2011). Functional network organization of the human brain.
 ## Installation
 
 We recommend installing the ggseg-atlases through the ggseg
-[r-universe](https://ggseg.r-universe.dev/ui#builds):
+[r-universe](https://ggsegverse.r-universe.dev/#builds):
 
 ``` r
 options(repos = c(
-  ggseg = "https://ggseg.r-universe.dev",
+  ggsegverse = "https://ggsegverse.r-universe.dev",
   CRAN = "https://cloud.r-project.org"
 ))
 
