@@ -21,7 +21,7 @@ knitr::opts_chunk$set(
 
 <!-- badges: start -->
 [![R-CMD-check](https://github.com/ggsegverse/ggsegPower/actions/workflows/R-CMD-check.yaml/badge.svg)](https://github.com/ggsegverse/ggsegPower/actions/workflows/R-CMD-check.yaml)
-[![r-universe](https://ggseg.r-universe.dev/badges/ggsegPower)](https://ggseg.r-universe.dev/ggsegPower)
+[![r-universe](https://ggsegverse.r-universe.dev/badges/ggsegPower)](https://ggsegverse.r-universe.dev/ggsegPower)
 <!-- badges: end -->
 
 This package contains dataset for plotting the Power atlas for ggsegverse.
@@ -33,13 +33,13 @@ Power JD, Cohen AL, Nelson SM, Wig GS, Barnes KA, Church JA, ... & Petersen SE
 ## Installation
 
 We recommend installing the ggseg-atlases through the ggseg
-[r-universe](https://ggseg.r-universe.dev/ui#builds):
+[r-universe](https://ggsegverse.r-universe.dev/#builds):
 
 ```{r}
 #| label: install-r-universe
 #| eval: false
 options(repos = c(
-  ggseg = "https://ggseg.r-universe.dev",
+  ggsegverse = "https://ggsegverse.r-universe.dev",
   CRAN = "https://cloud.r-project.org"
 ))
 
