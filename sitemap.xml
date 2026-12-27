@@ -1,12 +1,12 @@
 <urlset xmlns = 'http://www.sitemaps.org/schemas/sitemap/0.9'>
-<url><loc>/404.html</loc></url>
-<url><loc>/LICENSE-text.html</loc></url>
-<url><loc>/LICENSE.html</loc></url>
-<url><loc>/authors.html</loc></url>
-<url><loc>/index.html</loc></url>
-<url><loc>/news/index.html</loc></url>
-<url><loc>/reference/ggsegPower-package.html</loc></url>
-<url><loc>/reference/index.html</loc></url>
-<url><loc>/reference/power.html</loc></url>
+<url><loc>https://ggsegverse.github.io/ggsegPower/404.html</loc></url>
+<url><loc>https://ggsegverse.github.io/ggsegPower/LICENSE-text.html</loc></url>
+<url><loc>https://ggsegverse.github.io/ggsegPower/LICENSE.html</loc></url>
+<url><loc>https://ggsegverse.github.io/ggsegPower/authors.html</loc></url>
+<url><loc>https://ggsegverse.github.io/ggsegPower/index.html</loc></url>
+<url><loc>https://ggsegverse.github.io/ggsegPower/news/index.html</loc></url>
+<url><loc>https://ggsegverse.github.io/ggsegPower/reference/ggsegPower-package.html</loc></url>
+<url><loc>https://ggsegverse.github.io/ggsegPower/reference/index.html</loc></url>
+<url><loc>https://ggsegverse.github.io/ggsegPower/reference/power.html</loc></url>
 </urlset>
 
