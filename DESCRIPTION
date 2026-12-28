@@ -1,12 +1,12 @@
 Package: ggsegPower
-Title: Power Atlas for the 'ggseg' Ecosystem
-Version: 3.0.0
+Title: Power Atlas for the 'ggsegverse' Ecosystem
+Version: 3.0.1
 Authors@R: c(person("Athanasia Mo", "Mowinckel",
                     email = "a.m.mowinckel@psykologi.uio.no",
                     role = c("aut", "cre"),
                     comment = c(ORCID = "0000-0002-5756-0223")))
 Description: Power functional network cortical parcellation atlas for the
-    'ggseg' ecosystem. Provides a unified 'ggseg_atlas' object with 2D polygon
+    'ggsegverse' ecosystem. Provides a unified 'ggseg_atlas' object with 2D polygon
     geometry for use with 'ggseg'.
 License: MIT + file LICENSE
 Encoding: UTF-8
