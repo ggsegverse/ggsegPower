@@ -1,3 +1,7 @@
+# ggsegPower 3.0.1
+
+- The package describes itself as part of the ggsegverse
+
 # ggsegPower 3.0.0
 
 * `power` is rebuilt with the current ggseg.extra pipeline as an S7
